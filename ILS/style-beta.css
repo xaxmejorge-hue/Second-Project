@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background-color: #002333;
+}
+
+#navbar {
+    position: fixed;
+    width: 100%;
+    background-color: #011C28;
+    color: #fff;
+}
+
+#container-nav{
+    padding: 0.5rem 5rem;
+}
+
+#logo {
+    width: 300px;
+    height: 50px;
+    background-image: url(images/logo.png);
+    background-size: cover;
+    background-position: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap; /*related to responsiveness*/
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 15px 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: color 0.2s;
+}
+
+nav ul li a:hover {
+    color: #159A9C;
+}
+
+.header {
+    font-size: 3rem;
+    padding: 20% 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-text h1{
+    color: #fff;
+}
+
+.header-text p{
+    color: #159A9C;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center; 
+}
+
+.button-container h2{
+    color: #fff;
+    text-align: center;
+}
+
+.button-container #LetsGo-button{
+    background-color: #159A9C;
+    color: #011C28;
+    text-decoration: none;
+    padding: 20px 140px;
+    margin-top: 15px;
+    font-size: 3rem;
+    font-weight: bold;
+    border: none;               
+    border-radius: 25px;         
+    cursor: pointer;
+    transition: color 0.5s;
+}
+
+.button-container #LetsGo-button:hover{
+    background-color: #DEEFE7;
+}
+
+#container-about_project {
+    background-color: #011C28;
+    padding: 2% 3%;
+    width: 94%;
+    font-size: 2rem;
+    color: #fff;
+}
+
+.aboutbody {
+    font-size: 1.75rem;
+    margin-top: 0.5rem;
+    padding-right: 50%;
+    text-align: justify;
+}
+
+.projectsec {
+    margin: 7rem 0 0 50% ;
+}
+
+
+.projectbody {
+    font-size: 1.75rem;
+    margin-top: 1%;
+    padding: 0 1rem 0 0;
+    text-align: justify;
+}
+
+#contact{
+    padding: 2% 3%;
+    font-size: 2rem;
+    color: #fff;
+}
+
+form {
+    margin-top: 2rem;
+    text-align: left;
+    flex-direction: column;
+}
+
+form input{
+    width: 50%;
+    background-color: #011C28;
+    color: #fff;
+    padding: 10px;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+}
+
+form textarea {
+    width: 50%;
+    background-color: #011C28;
+    color: #fff;
+    padding: 10px;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    resize: vertical;
+    height: 9.375rem; /* 150px */
+}
+
+.button1{
+    background-color: #159A9C;
+    color: #011C28;
+    text-decoration: none;
+    padding: 10px 120px;
+    margin-top: 15px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: none;               
+    border-radius: 15px;         
+    cursor: pointer;
+    transition: color 0.5s;
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="credits.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <title>Credits</title>
+</head>
+<body>
+    <div id="navbar">
+        <div id="container-nav">
+            <nav>
+                <a href="ILS-beta.html" id="logo"></a>
+                <ul>
+                    <li><a href="ILS-beta.html#container-about_project">About</a></li>
+                    <li><a href="ILS-beta.html#contact">Contact</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="credits.html">Credits</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="credit-container">
+        <div class="introduction">
+            <div class="header">
+                <h1>Hello! I am <br>
+                <div id="name">Jorge Jarme</div>
+                </h1>
+            </div>     
+            <div class="intro-text">
+                <p>
+                    I am a novice web developer as I just started programming, but
+                    it is currently my favorite hobby aside from gaming and continue
+                    to improve and develop my skills in programming as I aspire to
+                    become a mobile app and web developer.
+                </p>        
+            </div>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/jorge.jarme"><i class="fab fa-facebook"></i></a>
+                <a href="https://github.com/xaxmejorge-hue"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div id="picture">
+            <img src="images/gundam_00_quanta crop.jpg" alt="Gundam 00 Quanta crop">
+        </div>
+    </div>
+    <div class="about-me-tabs">
+        <p class="tab-links active-link" onclick="opentab('future-career')">Future Career</p>
+        <p class="tab-links" onclick="opentab('education')">Education</p>
+        <p class="tab-links" onclick="opentab('hobbies')">Hobbies</p>
+        <p class="tab-links" onclick="opentab('favorites')">Favorites</p>
+    </div>
+    <div class="about-me-tab-contents active-tab" id="future-career">
+        <p>My future career would probably be a web developer for websites or a computer engineer, depending what suits me the best, but since I like technology, I would prefer to keep a job related to it.</p>
+    </div>
+    <div class="about-me-tab-contents" id="education">
+        <p>I am currently enrolled at STI Pasay-Edsa as a grade 12 student in a strand known as MAWD, which stands for Mobile App and Web Development.</p>
+    </div>
+    <div class="about-me-tab-contents" id="hobbies">
+        <p>My hobbies are playing video games, mainly PC games. Its genre varies such as rpg, first-person shooter, racing games, rogue-like, gacha, open world, and many more. I practice coding whenever I have time, listen to music, performing maintenance on my pc, and cooking simple yet delicious foods.</p>
+    </div>
+    <div class="about-me-tab-contents" id="favorites">
+        <p>I have plenty of favorites, when it comes to games, it can be Forza Horizon 4 or Warframe, favourite food I can't pick since all of them are delicious, favorite flavor would be cookies and cream, favorite place is home of course, and favorite thing to collect and build would be a gunpla, as you can see in my profile picture. :)</p>
+    </div>
+
+<script>
+    let tablinks = document.getElementsByClassName("tab-links");
+    let tabcontents = document.getElementsByClassName("about-me-tab-contents");
+    function opentab(tabname) {
+        for (tablink of tablinks) {
+            tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+</body>
+</html>

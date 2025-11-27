@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="topics.css">
+    <title>Printing Text</title>
+</head>
+<body>
+    <div id="navbar">
+        <div id="container-nav">
+            <nav>
+                <a href="../ILS-beta.html" id="logo"></a>
+                <ul>
+                    <li><a href="../ILS-beta.html#container-about_project">About</a></li>
+                    <li><a href="../ILS-beta.html#contact">Contact</a></li>
+                    <li><a href="../projects.html">Projects</a></li>
+                    <li><a href="../credits.html">Credits</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <aside id="sidebar">
+        <ul>
+        <li class="active">
+            <a href="intro-topics.html" class="active">
+                <span>Introduction</span>
+            </a>
+        </li>
+        <li>
+            <a href="variables.html">
+                <span>Variables</span>
+            </a>
+        </li>
+        <li>
+            <a href="data-types.html">
+                <span>Data Types</span>
+            </a>
+        </li>
+        <li>
+            <a href="printing-text.html">
+                <span>Printing Text</span>
+            </a>
+        </li>
+        <li>
+            <a href="getting-user-input.html">
+                <span>Getting User Input</span>
+            </a>
+        </li>
+        <li>
+            <a href="comments.html">
+                <span>Comments</span>
+            </a>
+        </li>
+        <li>
+            <a href="var-keyword.html">
+                <span>Var Keyword</span>
+            </a>
+        </li>
+        <li>
+            <a href="constants.html">
+                <span>Constants</span>
+            </a>
+        </li>
+        <li>
+            <a href="arithmetic-operators.html">
+                <span>Arithmetic Operators</span>
+            </a>
+        </li>
+        <li>
+            <a href="assignment-operators.html">
+                <span>Assignment Operators</span>
+            </a>
+        </li>
+    </ul>
+    </aside>
+    <main>
+        <div class="container">
+            <h2>Printing Text</h2>
+            <p>
+                • In C#, you can print text to the console using the <b>Console.WriteLine()</b> method. This method outputs the specified text followed by a new line.<br><br>
+
+                • Example:<br>
+                <pre><button class="copy-button" onclick="copyCode()">Copy</button><code>
+                <span class="comment">// This line prints "Hello, World"</span><br>
+                <span class="keyword">Console</span>.WriteLine(<span class="string">"Hello, World"</span>);
+                </code></pre>
+
+                <br>• You can also use <b>Console.Write()</b> method to print text without adding a new line at the end.<br><br>
+
+                • Example:<br>
+                <pre><button class="copy-button" onclick="copyCode()">Copy</button><code>
+                <span class="comment">// This line prints "Hello, World"</span><br>
+                <span class="keyword">Console</span>.Write(<span class="string">"Hello, "</span>);
+                <span class="keyword">Console</span>.Write(<span class="string">"World!"</span>);
+                </code></pre>
+
+                <br>• Both methods are part of the <b>System</b> namespace, so make sure to include <b>using System;</b> at the top of your code file.
+            </p>
+    </main>
+
+    <script src="topic.js"></script>
+</body>
+</html>

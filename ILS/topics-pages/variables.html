@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="topics.css">
+    <link rel="stylesheet" href="index.js">
+    <title>Variables</title>
+</head>
+<body>
+    <div id="navbar">
+        <div id="container-nav">
+            <nav>
+                <a href="../ILS-beta.html" id="logo"></a>
+                <ul>
+                    <li><a href="../ILS-beta.html#container-about_project">About</a></li>
+                    <li><a href="../ILS-beta.html#contact">Contact</a></li>
+                    <li><a href="../projects.html">Projects</a></li>
+                    <li><a href="../credits.html">Credits</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <aside id="sidebar">
+        <ul>
+        <li class="active">
+            <a href="intro-topics.html" class="active">
+                <span>Introduction</span>
+            </a>
+        </li>
+        <li>
+            <a href="variables.html">
+                <span>Variables</span>
+            </a>
+        </li>
+        <li>
+            <a href="data-types.html">
+                <span>Data Types</span>
+            </a>
+        </li>
+        <li>
+            <a href="printing-text.html">
+                <span>Printing Text</span>
+            </a>
+        </li>
+        <li>
+            <a href="getting-user-input.html">
+                <span>Getting User Input</span>
+            </a>
+        </li>
+        <li>
+            <a href="comments.html">
+                <span>Comments</span>
+            </a>
+        </li>
+        <li>
+            <a href="var-keyword.html">
+                <span>Var Keyword</span>
+            </a>
+        </li>
+        <li>
+            <a href="constants.html">
+                <span>Constants</span>
+            </a>
+        </li>
+        <li>
+            <a href="arithmetic-operators.html">
+                <span>Arithmetic Operators</span>
+            </a>
+        </li>
+        <li>
+            <a href="assignment-operators.html">
+                <span>Assignment Operators</span>
+            </a>
+        </li>
+    </ul>
+    </aside>
+    <main>
+        <div class="container">
+            <h2>Variables</h2>
+            <p>
+                • Allows programs to use data for performing tasks.<br>
+                • Reserves a <b>memory location</b> (a space in memory) for storing values.<br>
+                • Information stored in the location can be changed while the programs is running, hence its name.<br><br>
+
+                To use them, they must first be declared by specifying a <b>name</b> and a <b>data type</b>.
+
+                • Syntax for declaring a variable:<br>
+                <b>data_type variable_name = value;</b><br><br>
+
+                • Example:<br>
+                <pre><button class="copy-button" onclick="copyCode()">Copy</button><code>                
+                <span class="keyword">int</span> <span class="name">age</span> = <span class="number">25</span>;</code></pre><br>
+                In this example, an integer variable named <b>age</b> is declared and initialized with the value <b>25</b>.<br><br>
+
+                • Vairable names, also called identifiers, must follow these rules:<br>
+                - Must begin with a letter or an underscore (_).<br>
+                - Cannot begin with a number.<br>
+                - Can only contain letters, digits, and underscores.<br>
+                - Cannot use C# reserved words as names.<br>
+                - Are case-sensitive (example, Example, and EXAMPLE are different names).<br>
+            </p>
+        </div>
+    </main>
+
+    <script src="topic.js"></script>
+</body>
+</html>

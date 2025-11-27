@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="topics.css">
+    <title>Getting User Input</title>
+</head>
+<body>
+    <div id="navbar">
+        <div id="container-nav">
+            <nav>
+                <a href="../ILS-beta.html" id="logo"></a>
+                <ul>
+                    <li><a href="../ILS-beta.html#container-about_project">About</a></li>
+                    <li><a href="../ILS-beta.html#contact">Contact</a></li>
+                    <li><a href="../projects.html">Projects</a></li>
+                    <li><a href="../credits.html">Credits</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <aside id="sidebar">
+        <ul>
+        <li class="active">
+            <a href="intro-topics.html" class="active">
+                <span>Introduction</span>
+            </a>
+        </li>
+        <li>
+            <a href="variables.html">
+                <span>Variables</span>
+            </a>
+        </li>
+        <li>
+            <a href="data-types.html">
+                <span>Data Types</span>
+            </a>
+        </li>
+        <li>
+            <a href="printing-text.html">
+                <span>Printing Text</span>
+            </a>
+        </li>
+        <li>
+            <a href="getting-user-input.html">
+                <span>Getting User Input</span>
+            </a>
+        </li>
+        <li>
+            <a href="comments.html">
+                <span>Comments</span>
+            </a>
+        </li>
+        <li>
+            <a href="var-keyword.html">
+                <span>Var Keyword</span>
+            </a>
+        </li>
+        <li>
+            <a href="constants.html">
+                <span>Constants</span>
+            </a>
+        </li>
+        <li>
+            <a href="arithmetic-operators.html">
+                <span>Arithmetic Operators</span>
+            </a>
+        </li>
+        <li>
+            <a href="assignment-operators.html">
+                <span>Assignment Operators</span>
+            </a>
+        </li>
+    </ul>
+    </aside>
+    <main>
+        <div class="container">
+            <h2>Getting User Input</h2>
+            <p>
+                • In C#, you can get user input from the console using the <b>Console.ReadLine()</b> method. This method reads a line of text entered by the user and returns it as a string.<br><br>
+                
+                • Example:<br><br>
+                <pre><button class="copy-button" onclick="copyCode()">Copy</button><code>
+                <span class="comment">// This reads te user's input</span><br>
+                <span class="keyword">Console</span>.WriteLine(<span class="string">"Input:"</span>);
+                <span class="keyword">String</span> userinput = <span class="keyword">Console</span>.ReadLine();
+                <span class="keyword">Console</span>.WriteLine(<span class="string">"You typed: "</span> + userinput);
+                </code></pre>
+
+                <br>•Input values are always stored as strings. If you need to convert the input to another data type (e.g., int, float), you can use methods like <b>int.Parse()</b> or <b>float.Parse()</b>.<br><br>
+                • Example of converting input to an integer:<br><br>
+                <pre><button class="copy-button" onclick="copyCode()">Copy</button><code>
+                <span class="comment">// This reads the user's input and converts it to an integer</span><br>
+                <span class="keyword">Console</span>.WriteLine(<span class="string">"Enter a number:"</span>);
+                <span class="keyword">int</span> number = <span class="keyword">int</span>.Parse(<span class="keyword">Console</span>.ReadLine());
+                <span class="keyword">Console</span>.WriteLine(<span class="string">"You entered: "</span> + number);
+                </code></pre> 
+            </p>
+    </main>
+
+    <script src="topic.js"></script>
+</body>
+</html>
